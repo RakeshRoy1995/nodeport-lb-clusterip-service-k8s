@@ -15,3 +15,4 @@ minikube service welcome-service [ open and access welcome service in browser ]
 kubectl delete -f deployment.yaml [ delete pods ]
 kubectl delete -f service-nodeport.yaml [ remove ports from pods ]
 
+
